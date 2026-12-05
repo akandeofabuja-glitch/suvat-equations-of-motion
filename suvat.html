@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equations of Motion: 4 SUVAT Formulas &amp; Examples</title>
+<meta name="description" content="A clear guide to the four SUVAT equations of motion, with worked examples, choosing the right formula, and common mistakes to avoid.">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; line-height: 1.7; color: #1a1a1a; background: #fdfdf8; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 20px 48px; }
+h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 8px; color: #123a5c; }
+h2 { font-size: 1.4rem; line-height: 1.3; margin: 36px 0 10px; color: #123a5c; border-bottom: 2px solid #d9e6ef; padding-bottom: 6px; }
+h3 { font-size: 1.15rem; margin: 24px 0 8px; color: #1d4e73; }
+p { margin: 0 0 16px; }
+.byline { font-style: italic; color: #555; margin: 0 0 24px; }
+.lead { font-size: 1.1rem; }
+.formula { background: #eef4f8; border-left: 4px solid #1d4e73; padding: 12px 16px; margin: 16px 0; font-size: 1.1rem; }
+.example { background: #fff; border: 1px solid #d9e6ef; border-radius: 8px; padding: 18px 20px; margin: 20px 0; }
+.example p:last-child { margin-bottom: 0; }
+.table-wrap { overflow-x: auto; margin: 16px 0; }
+table { border-collapse: collapse; width: 100%; min-width: 480px; font-family: Arial, Helvetica, sans-serif; font-size: 0.95rem; }
+th, td { border: 1px solid #c8d6e0; padding: 10px 12px; text-align: left; }
+th { background: #123a5c; color: #fff; }
+tr:nth-child(even) td { background: #f2f7fa; }
+ul, ol { margin: 0 0 16px; padding-left: 24px; }
+li { margin-bottom: 8px; }
+a { color: #0b5fa5; word-break: break-all; }
+strong { color: #123a5c; }
+.note { background: #fff8e6; border: 1px solid #e8d28a; border-radius: 8px; padding: 14px 18px; margin: 20px 0; }
+.more-guides { margin-top: 40px; padding-top: 20px; border-top: 2px solid #d9e6ef; }
+@media (max-width: 600px) {
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.25rem; }
+  main { padding: 20px 16px 36px; }
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Equations of Motion: 4 SUVAT Formulas &amp; Examples</h1>
+<p class="byline">By Maurice Cotterell</p>
+
+<p class="lead">When an object speeds up or slows down at a steady rate while travelling in a straight line, a small set of linked formulas can describe the whole movement, and the full set is laid out at <a href="https://suvatequations.co.uk/equations-of-motion/">https://suvatequations.co.uk/equations-of-motion/</a>. Each formula ties together four of the five quantities that matter in such a problem, so once three values are known, the fourth can usually be worked out without needing anything else. That neat pattern is what makes this topic so useful in school physics, and it is also what makes it easy to learn once the pattern is clear.</p>
+
+<p>Picture a car pulling away from a junction, a ball tossed into the air, or a train easing into a station. In every case, the motion has a starting speed, a finishing speed, a rate of change of speed, a length of time, and a distance covered in a stated direction. If the rate of change stays the same from start to finish, the four formulas below are enough to connect those quantities. They do not need any extra information, and they do not work when the rate of change keeps shifting during the movement.</p>
+
+<h2>The five quantities behind the letters</h2>
+
+<p>The name SUVAT is simply a memory aid built from the first letter of each quantity. The letter s stands for displacement, which is how far an object has moved from its starting point in a stated direction, measured in metres. Displacement is a vector, so direction matters: moving 10 metres to the right is not the same as moving 10 metres to the left, even though the distance travelled is the same in both cases. Distance, by contrast, adds up the whole path taken and pays no attention to direction.</p>
+
+<p>The letter u stands for the speed at the start of the movement, measured in metres per second. The letter v stands for the speed at the end of the movement, also measured in metres per second. The letter a stands for acceleration, which is the rate at which speed changes, measured in metres per second squared. A positive value means speed is growing in the chosen direction, while a negative value means speed is shrinking in that direction, which is often called deceleration in everyday language. The letter t stands for time, measured in seconds.</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Symbol</th><th>Quantity</th><th>Unit</th></tr>
+<tr><td>s</td><td>Displacement</td><td>metres (m)</td></tr>
+<tr><td>u</td><td>Initial velocity</td><td>metres per second (m/s)</td></tr>
+<tr><td>v</td><td>Final velocity</td><td>metres per second (m/s)</td></tr>
+<tr><td>a</td><td>Acceleration</td><td>metres per second squared (m/s&sup2;)</td></tr>
+<tr><td>t</td><td>Time</td><td>seconds (s)</td></tr>
+</table>
+</div>
+
+<p>Keeping the units straight is half the battle. Every value that goes into a formula should be in these standard units before any arithmetic begins. A speed given in kilometres per hour, a distance given in centimetres, or a time given in minutes will give a wrong answer unless it is changed first. Writing each value with its unit beside it, in a short list at the top of the working, makes that check almost automatic.</p>
+
+<h2>The four formulas and what each one leaves out</h2>
+
+<p>There are four formulas, and each one leaves out exactly one of the five quantities. That is the key to choosing between them: find the quantity that is neither given nor asked for, then pick the formula that leaves that quantity out.</p>
+
+<div class="formula"><strong>Formula 1:</strong> v = u + at &nbsp;— leaves out s</div>
+<div class="formula"><strong>Formula 2:</strong> s = ut + &frac12;at&sup2; &nbsp;— leaves out v</div>
+<div class="formula"><strong>Formula 3:</strong> v&sup2; = u&sup2; + 2as &nbsp;— leaves out t</div>
+<div class="formula"><strong>Formula 4:</strong> s = &frac12;(u + v)t &nbsp;— leaves out a</div>
+
+<p>Formula 1 is the most direct way to find a finishing speed when the starting speed, the acceleration and the time are all known. Formula 2 is the one to reach for when the finishing speed is not given and not needed, and the distance covered is the goal. Formula 3 is the only one that can be used when time is missing altogether, because it is the only one that does not contain t. Formula 4 works from the average of the starting and finishing speeds, multiplied by the time, and it is handy when acceleration is not given and not needed.</p>
+
+<p>All four rest on the same two requirements: the acceleration must stay constant throughout the movement, and the movement must be in a straight line. If either requirement fails, the answers they give will be wrong, however carefully the arithmetic is done. That is why the first job in any problem is not to reach for a formula, but to check that the situation fits those requirements.</p>
+
+<h2>How to pick the right formula</h2>
+
+<p>A steady four-step routine takes the guesswork out of the choice. First, write down every quantity given in the question, with its value and its unit. Second, write down the quantity the question is asking for. Third, notice which quantity is neither given nor asked for, and choose the formula that leaves that quantity out. Fourth, rearrange that formula if needed so the unknown stands on its own, then put the numbers in and calculate.</p>
+
+<p>As a quick illustration, suppose the known quantities are u, a and t, and the unknown is v. The quantity that plays no part is s, so the formula that leaves out s is the right one: v = u + at. The same thinking works in every direction. If time is neither given nor asked for, the formula that leaves out t is the only one that can give an answer. If acceleration is neither given nor asked for, the formula that leaves out a is the one to use.</p>
+
+<p>Before substituting any numbers, settle which direction counts as positive. It might be upwards, to the right, or simply the direction the object starts moving in. Any quantity acting against that direction then takes a negative sign. Gravity, for example, pulls downwards, so if upwards is chosen as positive, the acceleration caused by gravity goes into the formula as a negative number. Getting the signs right at the start prevents a whole class of errors later.</p>
+
+<h2>Worked example 1: finding a finishing speed</h2>
+
+<div class="example">
+<p><strong>Question:</strong> A car pulls away from a standstill, gaining speed at 3 m/s&sup2;, and keeps that up for 8 seconds &mdash; what speed has it reached by then?</p>
+<p><strong>Known values:</strong> u = 0 m/s, a = 3 m/s&sup2;, t = 8 s. <strong>Unknown:</strong> v. Displacement is not given and not asked for.</p>
+<p><strong>Choice:</strong> Use Formula 1, v = u + at, because it leaves out s.</p>
+<p><strong>Working:</strong> v = 0 + (3 &times; 8) = 0 + 24 = <strong>24 m/s</strong>.</p>
+<p><strong>Check:</strong> The car starts from rest, so u is 0. Multiplying an acceleration of 3 m/s&sup2; by 8 seconds gives a gain of 24 m/s, which matches the answer. The size of the result is sensible for a car accelerating steadily for eight seconds.</p>
+</div>
+
+<h2>Worked example 2: finding how far a thrown ball rises</h2>
+
+<div class="example">
+<p><strong>Question:</strong> A ball leaves a hand moving upwards at 15 m/s; where is it, relative to its starting point, two seconds later, if upwards counts as positive and gravity is taken as 9.8 m/s&sup2;?</p>
+<p><strong>Known values:</strong> u = 15 m/s, a = &minus;9.8 m/s&sup2;, t = 2 s. <strong>Unknown:</strong> s. Final velocity is not given and not asked for.</p>
+<p><strong>Choice:</strong> Use Formula 2, s = ut + &frac12;at&sup2;, because it leaves out v.</p>
+<p><strong>Working:</strong> s = (15 &times; 2) + &frac12; &times; (&minus;9.8) &times; (2&sup2;) = 30 + &frac12; &times; (&minus;9.8) &times; 4 = 30 &minus; 19.6 = <strong>10.4 m</strong>.</p>
+<p><strong>Check:</strong> The first part, 30 m, is how far the ball would have travelled in two seconds if gravity had not slowed it. The second part, 19.6 m, is the distance gravity takes back over the same two seconds. The difference, 10.4 m, is the height above the starting point after two seconds. The acceleration is negative because gravity acts downwards while upwards was chosen as positive.</p>
+</div>
+
+<h2>Worked example 3: finding a stopping distance without time</h2>
+
+<div class="example">
+<p><strong>Question:</strong> A cyclist is moving at 12 m/s, then slows steadily at 4 m/s&sup2; until stopping altogether &mdash; how much ground is covered during that slowing?</p>
+<p><strong>Known values:</strong> u = 12 m/s, v = 0 m/s, a = &minus;4 m/s&sup2;. <strong>Unknown:</strong> s. Time is neither given nor asked for.</p>
+<p><strong>Choice:</strong> Use Formula 3, v&sup2; = u&sup2; + 2as, because it is the only formula that leaves out t.</p>
+<p><strong>Working:</strong> 0&sup2; = 12&sup2; + 2 &times; (&minus;4) &times; s, so 0 = 144 &minus; 8s, so 8s = 144, and s = <strong>18 m</strong>.</p>
+<p><strong>Check:</strong> Dividing 144 by 8 gives 18, and the unit is metres. The cyclist covers 18 metres while slowing from 12 m/s to a standstill, which is a plausible distance for a steady deceleration of that size.</p>
+</div>
+
+<h2>How the four formulas are built from two definitions</h2>
+
+<p>The formulas are not separate facts to memorise in isolation; they grow out of two simple definitions. The first definition says that acceleration is the change in velocity divided by the time taken, written as a = (v &minus; u) / t. Rearranging that definition gives Formula 1, v = u + at, directly.</p>
+
+<p>The second definition says that displacement equals average velocity multiplied by time. When acceleration is constant, the average velocity is simply halfway between the starting and finishing speeds, which is &frac12;(u + v). Multiplying that average by time gives Formula 4, s = &frac12;(u + v)t.</p>
+
+<p>Formula 2 comes from putting Formula 1 into Formula 4, replacing v with (u + at). The expression becomes s = &frac12;(u + u + at)t, which simplifies to s = ut + &frac12;at&sup2;. Formula 3 comes from removing time between Formula 1 and Formula 4, which produces v&sup2; = u&sup2; + 2as. The same four relationships can also be read from a velocity-time graph, where the area under the graph equals the displacement.</p>
+
+<p>The ideas behind these relationships go back to Galileo Galilei in the 16th century, whose experiments with objects in freefall and on inclined planes established the physics that the formulas describe. Knowing the derivation helps in two ways: it shows why the formulas only work for constant acceleration, and it gives a way to rebuild a forgotten formula from the two definitions rather than guessing.</p>
+
+<h2>When the formulas work, and when they do not</h2>
+
+<p>Three conditions must all hold before the formulas can be trusted. First, acceleration must stay uniform through the whole movement. Second, the movement must be in one direction along a straight line. Third, a reference point and a positive direction must be settled before any calculation begins.</p>
+
+<p>The formulas do not apply to three kinds of movement. They do not apply when acceleration varies, because that situation needs calculus, with velocity found from the integral of acceleration and displacement from the integral of velocity. They do not apply to circular motion, where direction keeps changing even if speed stays the same. And they do not apply to simple harmonic motion, such as springs and pendulums, where acceleration varies with position. Trying to force the formulas onto those cases will produce numbers, but the numbers will not describe what actually happens.</p>
+
+<p>That limit is worth remembering whenever a problem looks unusual. If a question mentions a changing force, a curved path, or a swinging object, the steady-acceleration formulas are the wrong tool, and a different method is needed. Recognising that early saves far more time than calculating a wrong answer carefully.</p>
+
+<h2>Projectiles: one movement, two directions</h2>
+
+<p>Projectile motion still uses these formulas, but it uses them twice: once for the horizontal direction and once for the vertical direction. The two directions are treated separately, and time is the quantity they share. Finding time from the vertical movement allows the horizontal distance to be worked out, and finding time from the horizontal movement allows the vertical position to be worked out.</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Direction</th><th>Acceleration</th><th>Which formulas apply</th></tr>
+<tr><td>Horizontal</td><td>0 m/s&sup2; (no air resistance)</td><td>s = ut only (Formula 2 simplified)</td></tr>
+<tr><td>Vertical</td><td>9.8 m/s&sup2; downward</td><td>All four formulas apply</td></tr>
+</table>
+</div>
+
+<p>Horizontally, with no air resistance, there is no acceleration, so the horizontal speed stays the same and the distance is simply speed multiplied by time. Vertically, gravity acts downwards at 9.8 m/s&sup2;, so all four formulas can be used, with the sign of the acceleration depending on which direction was chosen as positive. Keeping the two directions in separate lists of known and unknown values, with only time shared between them, keeps the working tidy and avoids mixing a horizontal speed into a vertical calculation.</p>
+
+<h2>Choosing a number for g</h2>
+
+<p>The standard value of gravitational acceleration used in these problems is g = 9.8 m/s&sup2;, but the exact value depends on the exam board, and the value printed on the exam data sheet should always be the one used. Different courses round it differently, so checking the sheet first is a small step that prevents a needless mark lost to a rounding difference.</p>
+
+<div class="table-wrap">
+<table>
+<tr><th>Curriculum</th><th>Value of g</th></tr>
+<tr><td>GCSE Physics (UK)</td><td>9.8 m/s&sup2; or 10 m/s&sup2;</td></tr>
+<tr><td>A-Level Physics (UK)</td><td>9.81 m/s&sup2;</td></tr>
+<tr><td>AP Physics (US)</td><td>9.8 m/s&sup2;</td></tr>
+<tr><td>IB Physics</td><td>9.81 m/s&sup2;</td></tr>
+</table>
+</div>
+
+<p>When upward is the positive direction, gravity goes into the formulas as a = &minus;9.8 m/s&sup2; in every vertical calculation. When downward is chosen as positive instead, gravity goes in as a positive number, but then every upward speed must take a negative sign. Either choice works, provided it is applied consistently to every quantity in the problem. The wider set of ideas behind steady acceleration, and the way each formula is tied to the quantity it leaves out, is set out alongside the companion material on <a href="https://suvatequations.co.uk/constant-acceleration-equations/">https://suvatequations.co.uk/constant-acceleration-equations/</a>, which covers the same constant-acceleration setting from a matching angle.</p>
+
+<h2>Four mistakes that cause most wrong answers</h2>
+
+<p>Most errors in this topic come from a small set of habits, and each one is easy to guard against once it is named. The first is starting without a positive direction. When no direction is settled at the start, the signs on velocity and acceleration drift out of step with each other, and the answer ends up with the wrong sign or the wrong size. Defining the direction in the first line of working prevents that.</p>
+
+<p>The second is using the wrong value for u. At the highest point of a thrown object, the velocity is 0 m/s, and that zero becomes the new starting velocity for the downward part of the journey, not the original throwing speed. Treating the two parts of the journey as one movement, or carrying the original speed into the second part, gives a wrong result.</p>
+
+<p>The third is giving gravity a positive sign when it should be negative. In freefall problems where upward is positive, acceleration is &minus;9.8 m/s&sup2;, not +9.8 m/s&sup2;. The sign follows the chosen direction, not the size of the number, so it must be set deliberately every time.</p>
+
+<p>The fourth is picking a formula that needs the missing quantity. If time is unknown and not needed, Formula 3 is correct, because it is the only one that leaves time out. Using Formula 1 or Formula 2 in that situation cannot give an answer, because both of them contain t. Checking that the final answer makes physical sense, by asking whether the size and the direction are plausible, catches most of these slips before the work is handed in.</p>
+
+<div class="note">
+<p><strong>A quick habit to keep:</strong> list the five quantities, mark the ones given, circle the one asked for, and cross out the one that plays no part. The formula that leaves out the crossed-out quantity is the one to use. That single habit turns most problems into a short, calm routine.</p>
+</div>
+
+<h2>Practice questions with worked answers</h2>
+
+<p>These three questions test the most frequently examined uses of the formulas. Try each one on paper first, then compare the working below.</p>
+
+<h3>1. A stone dropped from a cliff</h3>
+<p>A stone is let go from the top of a cliff and reaches the ground below after 4 seconds &mdash; how fast is it moving on arrival, and how tall is the cliff? Here u = 0 m/s, a = 9.8 m/s&sup2;, and t = 4 s, with downward chosen as positive.</p>
+<p>Final velocity uses Formula 1: v = u + at = 0 + (9.8 &times; 4) = <strong>39.2 m/s</strong>. Height uses Formula 2: s = ut + &frac12;at&sup2; = 0 + &frac12; &times; 9.8 &times; 16 = 4.9 &times; 16 = <strong>78.4 m</strong>. The cliff is 78.4 metres high, and the stone is travelling at 39.2 m/s when it reaches the base.</p>
+
+<h3>2. A train coming to a stop</h3>
+<p>A train slows at a steady rate from 30 m/s until it halts, covering 450 m in the process &mdash; what is its deceleration, and how long does the stop take?</p>
+<p>Deceleration uses Formula 3, because time is not given: v&sup2; = u&sup2; + 2as gives 0 = 900 + 2 &times; a &times; 450, so 0 = 900 + 900a, so a = <strong>&minus;1 m/s&sup2;</strong>. The minus sign shows the acceleration acts against the direction of travel. Time then uses Formula 1: v = u + at gives 0 = 30 &minus; 1 &times; t, so t = <strong>30 s</strong>. The same time follows from Formula 4: 450 = &frac12; &times; (30 + 0) &times; t gives 450 = 15t, so t = 30 s, which agrees.</p>
+
+<h3>3. A ball launched sideways from a platform</h3>
+<p>A ball is sent sideways at 8 m/s from the edge of a platform 5 m above the ground &mdash; how long before it hits the ground, and how far sideways does it travel in that time?</p>
+<p>Vertically, the starting speed is 0 m/s, the distance to fall is 5 m, and a = 9.8 m/s&sup2; downward. Formula 2 gives 5 = 0 + &frac12; &times; 9.8 &times; t&sup2;, so 5 = 4.9t&sup2;, so t&sup2; = 5 / 4.9 = 1.0204, and t = <strong>about 1.01 s</strong>. Horizontally, the speed stays at 8 m/s, so the distance is s = ut = 8 &times; 1.01 = <strong>about 8.1 m</strong>. The ball lands just over eight metres from the base of the platform, a little over a second after launch.</p>
+
+<p>Working through those three questions shows the same pattern every time: list what is known, name what is asked for, pick the formula that leaves out the quantity that plays no part, and check the answer against common sense. Once that pattern feels familiar, the formulas stop being four separate facts to remember and start behaving like one connected tool. A steady acceleration, a straight line, and a clear positive direction are all that is needed for the tool to work, and the worked examples above show each step of that routine in action.</p>
+
+<div class="more-guides">
+<h2>More guides</h2>
+<p>More from SUVAT Equations: our physics guides on Netlify and Read the Docs.</p>
+</div>
+
+</main>
+</body>
+</html>
